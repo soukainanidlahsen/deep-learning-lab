@@ -1,0 +1,26 @@
+# Environnements virtuels
+venv/
+env/
+.nidlahsen_venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dossiers de configuration
+.ipynb_checkpoints/
+*.vscode/
+*.idea/
+
+# Fichiers de logs et temporaires
+*.log
+*.tmp
+
+# Données et modèles volumineux
+*.h5
+*.tflite
+*.csv
+
+# Systèmes d'exploitation
+.DS_Store
+Thumbs.db
