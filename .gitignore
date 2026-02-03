@@ -1,8 +1,13 @@
-# Environnements virtuels
+# Environnements virtuels Python (dans nidlahsen_venv)
+nidlahsen_venv/Lib/
+nidlahsen_venv/Scripts/
+nidlahsen_venv/Include/
+nidlahsen_venv/etc/
+nidlahsen_venv/share/
+nidlahsen_venv/pyvenv.cfg
 venv/
 env/
 .venv/
-nidlahsen_venv/
 .nidlahsen_venv/
 __pycache__/
 *.pyc
@@ -21,7 +26,6 @@ __pycache__/
 # Données et modèles volumineux
 *.h5
 *.tflite
-*.csv
 
 # Systèmes d'exploitation
 .DS_Store

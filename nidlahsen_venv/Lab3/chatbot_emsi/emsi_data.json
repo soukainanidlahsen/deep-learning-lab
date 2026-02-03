@@ -1,0 +1,266 @@
+{
+    "brochure_title": "La grande école des sciences de l'ingénieur",
+    "document_type": "brochure",
+    "language": "fr",
+    "institution": {
+        "name": "EMSI",
+        "full_name": "École Marocaine des Sciences de l'Ingénieur",
+        "status": "École d'ingénieur privée reconnue par l'État",
+        "slogan": "La grande école des sciences de l'ingénieur",
+        "member_of": "Honoris United Universities",
+        "locations": [
+            "Casablanca",
+            "Rabat",
+            "Marrakech",
+            "Fès",
+            "Tanger"
+        ],
+        "campus_count": 19,
+        "students_in_training": 16000,
+        "alumni_total": 21000,
+        "alumni_international": 5000,
+        "partner_recruiters": 400,
+        "career_centers": 6,
+        "labs_count": 150,
+        "faculty_count": 800,
+        "key_positioning": [
+            "N°1 des écoles d'ingénieurs privées au Maroc",
+            "Diplôme d'ingénieur d'État"
+        ]
+    },
+    "history_timeline": [
+        {
+            "year": 1986,
+            "event": "Création de l'EMSI Casablanca (avril)"
+        },
+        {
+            "year": 1990,
+            "event": "Première promotion"
+        },
+        {
+            "year": 1996,
+            "event": "Ouverture EMSI Rabat"
+        },
+        {
+            "year": 2004,
+            "event": "Ouverture EMSI Marrakech"
+        },
+        {
+            "year": 2008,
+            "event": "Démarrage Génie Civil & BTP et Génie Industriel"
+        },
+        {
+            "year": 2011,
+            "event": "Accréditation de toutes les filières dans l'ensemble des villes"
+        },
+        {
+            "year": 2016,
+            "event": "Démarrage de la filière Génie Financier"
+        },
+        {
+            "year": 2018,
+            "event": "EMSI reconnue par l'État et rejoint Honoris United Universities"
+        },
+        {
+            "year": 2018,
+            "event": "Démarrage de la filière Génie Électrique & Systèmes Intelligents"
+        },
+        {
+            "year": 2019,
+            "event": "Ouverture EMSI Tanger"
+        },
+        {
+            "year": 2023,
+            "event": "Ouverture EMSI Fès"
+        },
+        {
+            "year": 2024,
+            "event": "Adhésion au réseau CDIO"
+        },
+        {
+            "year": 2025,
+            "event": "Ouverture nouveau campus Casa Anfa"
+        }
+    ],
+    "honoris_united_universities": {
+        "description": "Premier réseau panafricain d'enseignement supérieur privé",
+        "students": 100000,
+        "campuses_and_centers": 76,
+        "countries": 10,
+        "cities": 26,
+        "nationalities": 60,
+        "programs": 490,
+        "labs_and_innovation_centers": 12,
+        "career_centers": 26
+    },
+    "reasons_to_join": [
+        {
+            "title": "Excellence académique",
+            "highlights": [
+                "Diplôme d'ingénieur reconnu par l'État",
+                "800+ enseignants issus du monde académique et professionnel",
+                "150+ laboratoires modernes",
+                "Pédagogie orientée compétences et projets",
+                "Accès à des certifications internationales"
+            ]
+        },
+        {
+            "title": "Employabilité",
+            "highlights": [
+                "400+ recruteurs partenaires",
+                "21000+ lauréats dont 5000+ à l'international",
+                "6 centres de carrières",
+                "Forums, job datings, stages et PFE encadrés",
+                "Coaching carrière, mentorat, soft skills"
+            ]
+        },
+        {
+            "title": "Vie estudiantine",
+            "highlights": [
+                "Clubs techniques, scientifiques, artistiques et sociaux",
+                "Activités culturelles, sportives et solidaires",
+                "Projets inter-campus et compétitions"
+            ]
+        },
+        {
+            "title": "Recherche & innovation",
+            "highlights": [
+                "95+ distinctions en recherche appliquée",
+                "360+ publications scientifiques",
+                "Projets inter-entreprises et inter-écoles",
+                "Accès à des plateformes de simulation et prototypage"
+            ]
+        },
+        {
+            "title": "Ouverture à l'international",
+            "highlights": [
+                "Programmes de double diplomation",
+                "Mobilité académique",
+                "Universités partenaires",
+                "Intégration au réseau Honoris United Universities"
+            ]
+        }
+    ],
+    "degrees": {
+        "degree_type": "Diplôme d'ingénieur d'État",
+        "preparatory_cycle_duration_years": 2,
+        "engineering_cycle_duration_years": 3
+    },
+    "majors": [
+        {
+            "code": "IIR",
+            "name": "Ingénierie Informatique & Réseaux",
+            "type": "Diplôme d'ingénieur d'État",
+            "description": "Formation d'ingénieurs polyvalents capables de concevoir, développer, sécuriser et déployer des solutions numériques innovantes.",
+            "options": [
+                "IA & Data Science",
+                "Cybersécurité & Infrastructures Réseaux",
+                "Développement Digital & Systèmes d'Information"
+            ],
+            "careers": [
+                "Data scientist",
+                "Ingénieur IA",
+                "Architecte Big Data",
+                "Ingénieur cybersécurité",
+                "Développeur full stack",
+                "DevOps engineer"
+            ]
+        },
+        {
+            "code": "IAII",
+            "name": "Ingénierie des Automatismes & Informatique Industrielle",
+            "type": "Diplôme d'ingénieur d'État",
+            "description": "Formation à la conception et au pilotage de systèmes automatisés et de solutions d'industrie intelligente.",
+            "careers": [
+                "Ingénieur automatisme",
+                "Ingénieur systèmes embarqués",
+                "Responsable maintenance industrielle"
+            ]
+        },
+        {
+            "code": "GI",
+            "name": "Génie Industriel",
+            "type": "Diplôme d'ingénieur d'État",
+            "description": "Formation au pilotage de la performance industrielle, à la supply chain et à la transformation digitale de l'usine.",
+            "careers": [
+                "Ingénieur production",
+                "Ingénieur logistique",
+                "Ingénieur Lean",
+                "Consultant industrie 4.0"
+            ]
+        },
+        {
+            "code": "GESI",
+            "name": "Génie Électrique & Systèmes Intelligents",
+            "type": "Diplôme d'ingénieur d'État",
+            "description": "Formation à la maîtrise des systèmes électriques, énergies intelligentes et solutions d'automatisation avancée.",
+            "careers": [
+                "Ingénieur efficacité énergétique",
+                "Spécialiste smart grids",
+                "Ingénieur robotique industrielle"
+            ]
+        },
+        {
+            "code": "GC",
+            "name": "Génie Civil, Bâtiments & Travaux Publics",
+            "type": "Diplôme d'ingénieur d'État",
+            "description": "Formation généraliste couvrant les structures, infrastructures, hydraulique et aménagement urbain.",
+            "careers": [
+                "Ingénieur structure",
+                "Ingénieur travaux BTP",
+                "BIM manager",
+                "Expert smart building"
+            ]
+        },
+        {
+            "code": "GF",
+            "name": "Génie Financier",
+            "type": "Diplôme d'ingénieur d'État",
+            "description": "Formation d'ingénieurs capables d'analyser, modéliser et piloter les décisions financières.",
+            "options": [
+                "Actuariat et Finance",
+                "Ingénierie et Corporate Finance"
+            ],
+            "careers": [
+                "Analyste financier",
+                "Risk manager",
+                "Actuaire",
+                "Consultant FinTech"
+            ]
+        }
+    ],
+    "infrastructure": {
+        "labs_count": 150,
+        "labs_types": [
+            "Laboratoires informatiques",
+            "Laboratoire automatismes industriels",
+            "Usine pilote",
+            "Laboratoire réseaux",
+            "Laboratoire matériaux de construction"
+        ]
+    },
+    "employability": {
+        "alumni_active": 21000,
+        "recruiter_partners": 400,
+        "career_centers": 6,
+        "employment_rate": "9 lauréats sur 10 en 6 mois"
+    },
+    "research": {
+        "distinctions": 95,
+        "publications": 360
+    },
+    "testimonials": [
+        {
+            "name": "Fatima Zahra YECHHAB",
+            "major": "IIR",
+            "promotion": 2024,
+            "position": "Software Engineer - Capgemini"
+        },
+        {
+            "name": "Loubna CHALKHANE",
+            "major": "GI",
+            "promotion": 2024,
+            "position": "Ingénieur R&D Industrie 4.0 - Vinci Energies"
+        }
+    ]
+}

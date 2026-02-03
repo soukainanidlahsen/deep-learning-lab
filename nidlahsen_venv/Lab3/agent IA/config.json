@@ -1,0 +1,10 @@
+{
+    "name": "web-search-agent",
+    "version": "1.0.0",
+    "description": "MCP-based web search agent using Ollama",
+    "dependencies": {
+        "mcp": "Model Context Protocol for tool integration",
+        "ollama": "LLM backend (llama3.2:1b)",
+        "streamlit": "Web UI"
+    }
+}
